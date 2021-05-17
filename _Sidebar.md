@@ -2,7 +2,7 @@
 <summary>📌 팀 규칙</summary>
 <div markdown="1">       
 
-- [Ground Rule](https://github.com/janeljs/baseball/wiki/Ground-Rule)
+- [Ground Rule](https://github.com/janeljs/airbnb/wiki/Ground-Rule)
 </div>
 </details>
 
