@@ -1,4 +1,12 @@
 <details>
+<summary>📌 팀 규칙</summary>
+<div markdown="1">       
+
+- [Ground Rule](https://github.com/janeljs/baseball/wiki/Ground-Rule)
+</div>
+</details>
+
+<details>
 <summary>🗣️ 회의록</summary>
 <div markdown="1">       
 
