@@ -1,4 +1,5 @@
-## 브랜치 규칙
+# 팀 규칙
+## 브랜치 
 - iOS/feature/16/component 
 - iOS-dev, fe-dev, be-dev
 - deploy
@@ -7,11 +8,11 @@
   - default branch
   - 최종 코드 (iOS + FE + BE)
 
-## Issue 발행 규칙
+## Issue 발행 
 - FE/iOS/BE badge 달기
 - [FE/iOS/BE] 태스크 명 
 
-## 커밋 메시지 규칙
+## 커밋 메시지
 ```
 [태그] 커밋 메시지 [이슈 번호]
 ```
