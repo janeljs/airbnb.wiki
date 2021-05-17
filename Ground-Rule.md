@@ -8,9 +8,13 @@
   - default branch
   - 최종 코드 (iOS + FE + BE)
 
+<br/>
+
 ## Issue 발행 
 - FE/iOS/BE badge 달기
 - [FE/iOS/BE] 태스크 명 
+
+<br/>
 
 ## 커밋 메시지
 ```
@@ -28,12 +32,15 @@ feat: Connect weather API (#31)
 * test: 테스트 코드 : 빠진 테스트의 추가, 테스트의 리팩터링; Production Code의 변경 없음 
 * chore: 그외 기타 : updating grunt tasks etc; Production Code의 변경 없음
 
+<br/>
+
 ## 작업 상황 공유
 - 회의 시간 
    - 기본: 화, 목 2시 / 월, 수, 금 3시 (휴일 제외)
    - 필요할 때 언제든😆
    - 슬랙으로 필요할 때마다 연락
 
+<br/>
 
 ## 회고
 - 담벼락에 자유롭게 글 남기기!
