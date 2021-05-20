@@ -10,7 +10,8 @@
 <summary>🗣️ 회의록</summary>
 <div markdown="1">       
 
-- [[0517] API 구조](https://github.com/janeljs/airbnb/wiki/%5B0517%5D-API-%EA%B5%AC%EC%A1%B0)
+- [[0517] API 1st draft](https://github.com/janeljs/airbnb/wiki/%5B0517%5D-API-%EA%B5%AC%EC%A1%B0)
+- [[0518] API 2nd draft](https://github.com/janeljs/airbnb/wiki/%5B0518%5D-API-%EA%B5%AC%EC%A1%B0-2nd-draft)
 </div>
 </details>
 
