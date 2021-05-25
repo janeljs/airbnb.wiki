@@ -12,6 +12,7 @@
 
 - [[0517] API 1st draft](https://github.com/janeljs/airbnb/wiki/%5B0517%5D-API-%EA%B5%AC%EC%A1%B0)
 - [[0518] API 2nd draft](https://github.com/janeljs/airbnb/wiki/%5B0518%5D-API-%EA%B5%AC%EC%A1%B0-2nd-draft)
+- [[0525] ERD 1st draft](https://github.com/janeljs/airbnb/wiki/%5B0525%5D-ERD-1st-draft)
 </div>
 </details>
 
