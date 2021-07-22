@@ -17,6 +17,13 @@
 </details>
 
 <details>
+<summary>🐾 학습 정리 및 느낀점</summary>
+<div markdown="1">       
+- 
+</div>
+</details>
+
+<details>
 <summary>📝 회고록</summary>
 <div markdown="1">       
 
