@@ -13,6 +13,7 @@
 - [[0517] API 1st draft](https://github.com/janeljs/airbnb/wiki/%5B0517%5D-API-%EA%B5%AC%EC%A1%B0)
 - [[0518] API 2nd draft](https://github.com/janeljs/airbnb/wiki/%5B0518%5D-API-%EA%B5%AC%EC%A1%B0-2nd-draft)
 - [[0525] ERD 1st draft](https://github.com/janeljs/airbnb/wiki/%5B0525%5D-ERD-1st-draft)
+- [[0722] 프로젝트 연장 회의](https://github.com/janeljs/airbnb/wiki/%5B0722%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%97%B0%EC%9E%A5-%ED%9A%8C%EC%9D%98)
 </div>
 </details>
 
