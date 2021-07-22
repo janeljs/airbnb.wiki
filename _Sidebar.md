@@ -18,9 +18,16 @@
 </details>
 
 <details>
-<summary>🐾 학습 정리 및 느낀점</summary>
+<summary>🐾 FE</summary>
 <div markdown="1">       
-- 
+  - 
+</div>
+</details>
+
+<details>
+<summary>🐾 BE</summary>
+<div markdown="1">       
+  - 
 </div>
 </details>
 
