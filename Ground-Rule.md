@@ -1,4 +1,3 @@
-# 팀 규칙
 ## 브랜치 전략
 - iOS/feature/16/component 
 - iOS-dev, fe-dev, be-dev
