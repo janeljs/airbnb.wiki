@@ -28,7 +28,7 @@
 <summary>📝 프로젝트 회고</summary>
 <div markdown="1">       
 
-- [프로젝트 회고](https://github.com/janeljs/airbnb/wiki/%EB%8B%B4%EB%B2%BC%EB%9D%BD)
+- [프로젝트 회고](https://github.com/janeljs/airbnb/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%9A%8C%EA%B3%A0)
 
 </div>
 </details>
